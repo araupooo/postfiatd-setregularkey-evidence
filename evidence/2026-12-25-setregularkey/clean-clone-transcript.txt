@@ -1,0 +1,16 @@
+$ git clone pack3 clone-setregularkey
+$ cd clone-setregularkey && git rev-parse HEAD
+ebee5d2c65558d77e92223408f3113ae8c29c398
+$ python3 evidence/2026-12-25-setregularkey/harness/model.py > /tmp/harness-out.json 2>/tmp/harness-err.log; echo exit:$?; cat /tmp/harness-err.log
+exit:0
+HARNESS PASS: 50/50 cases passed
+digest: 4574618a8357d42a1dbe0e3077a1b18d201971b572a879364b89c5d5e2d74dd7
+$ cd evidence/2026-12-25-setregularkey && sha256sum -c MANIFEST.sha256
+REPORT.md: OK
+INDEX.md: OK
+harness/model.py: OK
+scripts/verify-upstream-pin.sh: OK
+logs/harness.json: OK
+logs/harness.log: OK
+clean-clone-transcript.txt: OK
+CLEAN CLONE PASS
