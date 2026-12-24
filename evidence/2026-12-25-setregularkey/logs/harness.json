@@ -1,0 +1,259 @@
+{
+  "cases": [
+    {
+      "case": "tx_format_type5_not_delegatable_optional_regkey",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_universal_only_mask",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "account_root_regkey_optional_and_flag_values",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "consequences_blocker",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "base_fee_password_armed_master_zero",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "base_fee_password_spent_normal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "base_fee_nonmaster_or_unknown_or_missing_normal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "base_fee_multisign_signer_count",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_master_as_regkey_fix_on_bad_regkey",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_master_as_regkey_fix_off_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_regkey_absent_or_other_fix_on_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "generic_preflight_zero_account_bad_src",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "generic_preflight_bad_fee",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "generic_preflight_bad_signing_key_tem_bad_signature",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "generic_preflight_delegate_same_account_bad_signer",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "generic_preflight2_bad_signature_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_seq_sign_fee",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_no_account_ter_no_account",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_past_seq_tef_past_seq",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_prior_max_already",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_fee_insufficient_open_tel_insuf_fee_p",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_fee_balance_closed_tec_insuff_fee",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_fee_balance_open_ter_insuf_fee_b",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_fee_zero_skips_balance",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_permission_delegate_missing",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_default_success_no_override",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "sign_fix_on_regular_key_ok_master_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "sign_fix_on_master_enabled_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "sign_fix_on_master_disabled_tef_master_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "sign_fix_on_other_key_tef_bad_auth",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "sign_fix_on_legacy_regkey_equals_account_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "sign_fix_off_master_enabled_and_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "sign_fix_off_regular_key_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "sign_fix_off_other_with_regkey_tef_bad_auth",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "sign_fix_off_other_no_regkey_tef_bad_auth_master",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "sign_unknown_key_type_tef_bad_auth",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "multi_no_signer_list_tef_not_multi_signing",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "multi_quorum_not_met_tef_bad_quorum",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "multi_quorum_met_phantom_and_master_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "multi_signer_not_in_list_or_unknown_key_tef_bad_signature",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "multi_master_disabled_signer_tef_master_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "multi_regular_key_signer_ok_and_mismatch",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_set_regkey_overwrites",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_set_regkey_master_disabled_no_signers_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_remove_regkey_master_enabled_or_signers_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_remove_regkey_master_disabled_no_signers_no_alternative",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_account_tef_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_password_spent_set_only_zero_minimum_fee",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "accountset_disable_master_requires_alternative",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "accountset_disable_master_master_signed_and_clear",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "4574618a8357d42a1dbe0e3077a1b18d201971b572a879364b89c5d5e2d74dd7",
+  "overall_pass": true,
+  "passed": 50,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 50
+}
